@@ -1,3 +1,13 @@
-Cyber Operations (Defense & Forensics) student at the University of Arizona, graduating May 2027. Interested in SOC, incident response and digital forensics. Studying for Security+.
+![Ezra Doherty, Cyber Operations](banner.jpg)
 
-ezradoherty.com | linkedin.com/in/ezradoherty
+# Ezra Doherty
+I'm a University of Arizona Cyber Operations student (BAS, Defense & Forensics), graduating May 2027. I'm interested in SOC and incident response roles where I can use digital forensics and threat intelligence to investigate alerts. Currently studying for Security+.
+
+## Selected labs
+University coursework in controlled lab environments.
+- **SIEM investigation (Elastic Stack):** Filtered instructor-generated malicious traffic to identify suspicious hosts and events, and built dashboards for triage.
+- **Malware analysis (Ghidra):** Reverse-engineered a Windows sample in an isolated VM, found a UDP data-exfiltration routine and wrote a Suricata signature for it.
+- **Network traffic analysis (Wireshark):** Used display filters and stream analysis to reconstruct activity from packet captures.
+- **Network reconnaissance (Nmap):** Ran host discovery and service detection on a controlled network.
+
+[Portfolio](https://ezradoherty.com) | [LinkedIn](https://www.linkedin.com/in/ezradoherty)
