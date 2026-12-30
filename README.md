@@ -5,7 +5,7 @@ I'm a University of Arizona Cyber Operations student (BAS, Defense & Forensics),
 
 ## Selected labs
 University coursework in controlled lab environments.
-- **SIEM investigation (Elastic Stack):** Filtered instructor-generated malicious traffic to identify suspicious hosts and events, and built dashboards for triage.
+- **SIEM investigation (Elastic Stack, MITRE Caldera):** Investigated a simulated intrusion through log review and targeted filtering to identify the affected hosts, and built a Kibana incident dashboard.
 - **Malware analysis (Ghidra):** Reverse-engineered a Windows sample in an isolated VM, found a UDP data-exfiltration routine and wrote a Suricata signature for it.
 - **Network traffic analysis (Wireshark):** Used display filters and stream analysis to reconstruct activity from packet captures.
 - **Network reconnaissance (Nmap):** Ran host discovery and service detection on a controlled network.
