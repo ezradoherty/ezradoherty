@@ -5,7 +5,7 @@ I'm a University of Arizona Cyber Operations student (BAS, Defense & Forensics),
 
 ## Selected labs
 University coursework in controlled lab environments.
-- **SIEM investigation ([Elastic Stack](https://github.com/ezradoherty/elastic-siem-fundamentals), [MITRE Caldera](https://github.com/ezradoherty/caldera-incident-triage)):** Investigated a simulated intrusion through log review and targeted filtering to identify the affected hosts, and built a Kibana incident dashboard.
+- **SIEM investigation (Elastic Stack, [MITRE Caldera](https://github.com/ezradoherty/caldera-incident-triage)):** Investigated a simulated intrusion through log review and targeted filtering to identify the affected hosts, and built a Kibana incident dashboard.
 - **Malware analysis (Ghidra):** Reverse-engineered a Windows sample in an isolated VM, found a UDP data-exfiltration routine and wrote a Suricata signature for it.
 - **[Network traffic analysis (Wireshark)](https://github.com/ezradoherty/wireshark-traffic-analysis):** Used display filters and stream analysis to reconstruct activity from packet captures.
 - **Network reconnaissance (Nmap):** Ran host discovery and service detection on a controlled network.
